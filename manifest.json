@@ -1,0 +1,18 @@
+{
+  "id": "xhzone",
+  "name": "XHZone",
+  "version": "1.0.1",
+  "description": "XHZone 影视站源，保留全部分类，支持全部分页、搜索、详情与 HLS 播放。",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "xhzone.life",
+    "www.xhzone.life",
+    "*.cdnsolutions.media"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://xhzone.life"
+}
